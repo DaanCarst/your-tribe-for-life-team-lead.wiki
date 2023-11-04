@@ -1,0 +1,4 @@
+Tijdens de afgelopen 3 sprint ben ik teamlead geweest voor squadD op elke maandag ochtend. Tijdens deze dagen heb ik studenten geholpen met bijvoorbeeld hun leer & deeltaken door vragen te beantwoorden of te helpen door een code/desgin review te doen en hun issues te geven op hun github project. <br>
+![](https://cdn.discordapp.com/attachments/793090681010257933/1170432818879402067/Schermafbeelding_2023-11-04_193704.png?ex=65590581&is=65469081&hm=3079154d6a289b41d93cceb6736f57a0357d15ba7cc47aa43ab10c5f65fa05d6&)
+
+Er waren dagen dat er wat minder hulp nodig was maar er waren ook dagen dat ik actief eerste jaars studenten heb kunnen helpen. Zoals op de dag dat hun de Grid opdracht hadden gekregen, hier heb ik geholpen door meerdere studenten uitteleggen wat grid is en in welke situaties je dit zou kunnen gebruiken. Ook heb ik hier geholpen met het opzetten van dit project en heb ik dus laten zien hoe je grid gebruikt.
